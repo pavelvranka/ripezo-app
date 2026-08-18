@@ -1,0 +1,447 @@
+/* =========================================================================
+   RIPEZO – styly
+   Vzhled ve stylu Material Design 3. Světlý/tmavý motiv řešíme funkcí
+   light-dark(): první hodnota = světlý režim, druhá = tmavý.
+   O tom, který režim platí, rozhoduje vlastnost color-scheme níže.
+   ========================================================================= */
+
+:root {
+  /* Výchozí = řídit se systémem (světlý i tmavý dle nastavení telefonu) */
+  color-scheme: light dark;
+
+  /* --- Material 3 barvy (světlá / tmavá) --- */
+  --primary:            light-dark(#6750A4, #D0BCFF);
+  --on-primary:         light-dark(#FFFFFF, #381E72);
+  --primary-container:  light-dark(#EADDFF, #4F378B);
+  --on-primary-container: light-dark(#21005D, #EADDFF);
+
+  --background:         light-dark(#FEF7FF, #141218);
+  --on-background:      light-dark(#1D1B20, #E6E0E9);
+  --surface:            light-dark(#FEF7FF, #141218);
+  --surface-container:  light-dark(#F3EDF7, #211F26);
+  --surface-container-high: light-dark(#ECE6F0, #2B2930);
+  --on-surface:         light-dark(#1D1B20, #E6E0E9);
+  --on-surface-variant: light-dark(#49454F, #CAC4D0);
+  --outline:            light-dark(#79747E, #938F99);
+  --outline-variant:    light-dark(#CAC4D0, #49454F);
+
+  --error:              light-dark(#B3261E, #F2B8B5);
+  --on-error:           light-dark(#FFFFFF, #601410);
+
+  /* Rozměry */
+  --app-bar-height: 56px;
+  --bottom-nav-height: 72px;
+  --radius: 16px;
+  --radius-sm: 10px;
+}
+
+/* Ruční přepínač v Nastavení přebíjí systém: */
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"]  { color-scheme: dark; }
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--on-background);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ---------- Horní lišta ---------- */
+.app-bar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: calc(var(--app-bar-height) + env(safe-area-inset-top));
+  padding-top: env(safe-area-inset-top);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 16px;
+  padding-right: 8px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--outline-variant);
+  z-index: 10;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--on-surface);
+}
+
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 20px;
+  color: var(--on-surface);
+}
+.icon-button:active { background: var(--surface-container-high); }
+
+/* ---------- Obsah obrazovek ---------- */
+.content {
+  padding: 16px;
+  /* Místo nahoře na lištu, dole na navigaci (i pro bezpečné zóny telefonu) */
+  padding-top: calc(var(--app-bar-height) + env(safe-area-inset-top) + 16px);
+  padding-bottom: calc(var(--bottom-nav-height) + env(safe-area-inset-bottom) + 16px);
+  min-height: 100%;
+}
+
+.screen-title {
+  margin: 4px 0 16px;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--on-surface);
+}
+
+.muted { color: var(--on-surface-variant); }
+.small { font-size: 13px; }
+
+/* ---------- Karta ---------- */
+.card {
+  background: var(--surface-container);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+/* ---------- Tlačítka ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 24px;
+  border: none;
+  border-radius: 24px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 16px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+.btn:active { opacity: 0.85; }
+.btn:disabled { opacity: 0.4; cursor: default; }
+
+.btn-block { display: flex; width: 100%; }
+
+.btn-tonal {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+}
+
+/* Řádek/mřížka tlačítek vedle sebe (zalomí se na malé šířce) */
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.card h3 { margin: 0 0 4px; font-size: 18px; }
+
+.reminder {
+  margin: 8px 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: light-dark(#FFDDB0, #5B4300);
+  color: light-dark(#4A2800, #FFDDB0);
+  font-size: 14px;
+}
+
+/* ---------- Seznam / karty s obsahem ---------- */
+.row-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.badge {
+  display: inline-block;
+  flex-shrink: 0;
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 8px;
+  background: var(--surface-container-high);
+  color: var(--on-surface-variant);
+}
+
+.note-preview {
+  margin: 8px 0 0;
+  white-space: pre-wrap;
+}
+
+/* Barevné štítky stavu tréninku */
+.badge-ok {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+}
+.badge-warn {
+  background: light-dark(#FFDDB0, #5B4300);
+  color: light-dark(#4A2800, #FFDDB0);
+}
+
+/* Klikací karta (detail v historii) */
+.card.clickable { cursor: pointer; }
+.card.clickable:active { background: var(--surface-container-high); }
+.chevron {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Řádky sérií v detailu historie */
+.set-lines { margin: 10px 0 4px; }
+.set-line {
+  display: flex;
+  gap: 10px;
+  padding: 4px 0;
+}
+.set-line + .set-line { border-top: 1px solid var(--outline-variant); }
+.summary { margin: 8px 0 0; font-weight: 600; }
+
+.card-actions {
+  display: flex;
+  gap: 4px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.text-btn {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font: inherit;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.text-btn:active { background: var(--surface-container-high); }
+.text-btn.danger { color: var(--error); }
+
+.empty-state {
+  text-align: center;
+  color: var(--on-surface-variant);
+  padding: 32px 16px;
+}
+
+/* ---------- Formulářová pole ---------- */
+.field { margin-bottom: 20px; }
+.field > label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--on-surface-variant);
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--outline);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--on-surface);
+  font: inherit;
+}
+.input:focus,
+.textarea:focus {
+  outline: 2px solid var(--primary);
+  border-color: transparent;
+}
+.textarea { min-height: 84px; resize: vertical; }
+
+/* Segmentovaná volba (typ měření, jednotka, …) */
+.segmented { display: flex; gap: 8px; flex-wrap: wrap; }
+.seg-btn {
+  flex: 1;
+  min-width: 100px;
+  padding: 10px 12px;
+  border: 1px solid var(--outline);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--on-surface);
+  font: inherit;
+  cursor: pointer;
+  text-align: center;
+}
+.seg-btn.active {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  border-color: transparent;
+  font-weight: 600;
+}
+.seg-btn small { display: block; font-size: 11px; opacity: 0.75; margin-top: 2px; }
+
+/* Řádek s checkboxem (alternativy) */
+.check-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+}
+.check-row input { width: 20px; height: 20px; }
+
+/* Akce ve formuláři (Zrušit / Uložit) */
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+.form-actions .btn { flex: 1; }
+
+/* Malé čtvercové tlačítko (šipky, odebrat) */
+.mini-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  background: var(--surface-container-high);
+  color: var(--on-surface);
+  font-size: 18px;
+  cursor: pointer;
+}
+.mini-btn:active { opacity: 0.8; }
+.mini-btn:disabled { opacity: 0.35; cursor: default; }
+.mini-btn.danger { color: var(--error); }
+
+/* Řádek s možností řazení (cviky v sekvenci) */
+.reorder-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+}
+.reorder-row + .reorder-row { border-top: 1px solid var(--outline-variant); }
+.reorder-row .order-num { color: var(--on-surface-variant); min-width: 24px; }
+.reorder-row .name { flex: 1; }
+.reorder-controls { display: flex; gap: 6px; }
+
+/* Rozbalovací nabídka (select) vypadá jako ostatní pole */
+select.input {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, var(--on-surface-variant) 50%),
+    linear-gradient(135deg, var(--on-surface-variant) 50%, transparent 50%);
+  background-position: calc(100% - 20px) center, calc(100% - 15px) center;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  padding-right: 40px;
+}
+
+/* Výběr alternativy v kartě cviku */
+.alt-select { max-width: 220px; padding: 8px 40px 8px 12px; font-size: 14px; }
+
+/* Série během tréninku */
+.sets-box { margin: 8px 0; }
+.set-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.set-num { color: var(--on-surface-variant); min-width: 22px; text-align: right; }
+.set-input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  text-align: center;
+}
+
+/* Spodní akce průběhu (dokončit / ukončit) */
+.run-end {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* „Čipy" na přidávání cviků do sekvence */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border: 1px solid var(--outline);
+  border-radius: 20px;
+  background: var(--surface);
+  color: var(--on-surface);
+  font: inherit;
+  cursor: pointer;
+}
+.chip:active { background: var(--surface-container-high); }
+
+/* ---------- Spodní navigace ---------- */
+.bottom-nav {
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  height: calc(var(--bottom-nav-height) + env(safe-area-inset-bottom));
+  padding-bottom: env(safe-area-inset-bottom);
+  display: flex;
+  background: var(--surface-container);
+  border-top: 1px solid var(--outline-variant);
+  z-index: 10;
+}
+
+.nav-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-decoration: none;
+  color: var(--on-surface-variant);
+  font-size: 12px;
+}
+.nav-icon { font-size: 22px; line-height: 1; }
+
+/* iOS nápověda na přidání na plochu */
+.ios-hint {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: calc(var(--bottom-nav-height) + env(safe-area-inset-bottom) + 12px);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  background: var(--surface-container-high);
+  color: var(--on-surface);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  font-size: 14px;
+  z-index: 20;
+}
+.ios-hint span { flex: 1; }
+
+/* Aktivní záložka (třídu přidává app.js) */
+.nav-item.active { color: var(--primary); }
+.nav-item.active .nav-icon {
+  background: var(--primary-container);
+  border-radius: 16px;
+  padding: 2px 16px;
+}

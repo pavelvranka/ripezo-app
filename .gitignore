@@ -1,0 +1,10 @@
+# Závislosti (instalují se z package.json, do gitu ani na Vercel nepatří)
+node_modules/
+
+# Systémové smetí
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
