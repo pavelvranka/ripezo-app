@@ -419,6 +419,40 @@ select.input {
 }
 .nav-icon { font-size: 22px; line-height: 1; }
 
+/* Modální okénko (info o cviku) */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 50;
+}
+.modal {
+  background: var(--surface-container);
+  color: var(--on-surface);
+  border-radius: var(--radius);
+  padding: 20px;
+  width: 100%;
+  max-width: 420px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+.modal h3 { margin: 0; font-size: 20px; }
+.info-note { white-space: pre-wrap; margin: 12px 0; line-height: 1.55; }
+.info-links { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+.info-link {
+  display: inline-block;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  text-decoration: none;
+  font-weight: 600;
+}
+
 /* iOS nápověda na přidání na plochu */
 .ios-hint {
   position: fixed;

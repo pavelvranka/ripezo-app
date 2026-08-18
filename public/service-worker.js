@@ -4,7 +4,7 @@
 //
 // DŮLEŽITÉ: když někdy změníš soubory appky, zvyš číslo verze níže
 // (např. ripezo-v1 -> ripezo-v2). Tím se stará cache zahodí a nahraje nová.
-const CACHE = 'ripezo-v1';
+const CACHE = 'ripezo-v2';
 
 // Soubory tvořící „kostru" appky (vše, co je potřeba pro offline běh).
 const ASSETS = [
@@ -20,6 +20,7 @@ const ASSETS = [
   './js/theme.js',
   './js/ui.js',
   './js/pwa.js',
+  './js/info.js',
   './js/exercise-meta.js',
   './js/screens/workout.js',
   './js/screens/exercises.js',

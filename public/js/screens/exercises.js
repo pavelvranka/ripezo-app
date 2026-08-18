@@ -9,7 +9,8 @@ import {
   updateExercise,
   deleteExercise,
 } from '../db.js';
-import { MEASUREMENT_TYPES, measurementLabel, youtubeSearchUrl } from '../exercise-meta.js';
+import { MEASUREMENT_TYPES, measurementLabel } from '../exercise-meta.js';
+import { openExerciseInfo } from '../info.js';
 
 // ---------- Seznam cviků ----------
 
@@ -60,14 +61,7 @@ function exerciseCard(ex) {
       ? el('p', { class: 'muted', text: `Alternativy: ${altCount}` })
       : null,
     el('div', { class: 'card-actions' }, [
-      el(
-        'button',
-        {
-          class: 'text-btn',
-          onClick: () => window.open(youtubeSearchUrl(ex.name), '_blank', 'noopener'),
-        },
-        'ℹ️ Info'
-      ),
+      el('button', { class: 'text-btn', onClick: () => openExerciseInfo(ex) }, 'ℹ️ Info'),
       el('button', { class: 'text-btn', onClick: () => renderExerciseForm(ex) }, 'Upravit'),
       el(
         'button',
@@ -96,6 +90,7 @@ async function renderExerciseForm(existing) {
         measurementType: existing.measurementType,
         timeUnit: existing.timeUnit || 's',
         note: existing.note || '',
+        videoUrl: existing.videoUrl || '',
         alternativeExerciseIds: [...(existing.alternativeExerciseIds || [])],
       }
     : {
@@ -103,6 +98,7 @@ async function renderExerciseForm(existing) {
         measurementType: 'weight_reps',
         timeUnit: 's',
         note: '',
+        videoUrl: '',
         alternativeExerciseIds: [],
       };
 
@@ -164,12 +160,25 @@ async function renderExerciseForm(existing) {
 
         // Poznámka
         el('div', { class: 'field' }, [
-          el('label', { text: 'Poznámka k technice (nepovinné)' }),
+          el('label', { text: 'Popis / poznámka k technice (nepovinné)' }),
           el('textarea', {
             class: 'textarea',
-            placeholder: 'Vlastní poznámka – např. na co si dát pozor.',
+            placeholder: 'Např. na co si dát pozor při provedení.',
             onInput: (e) => (draft.note = e.target.value),
             text: draft.note,
+          }),
+        ]),
+
+        // Odkaz na video
+        el('div', { class: 'field' }, [
+          el('label', { text: 'Odkaz na video (nepovinné)' }),
+          el('input', {
+            class: 'input',
+            type: 'url',
+            inputmode: 'url',
+            placeholder: 'https://www.youtube.com/…',
+            value: draft.videoUrl,
+            onInput: (e) => (draft.videoUrl = e.target.value),
           }),
         ]),
 

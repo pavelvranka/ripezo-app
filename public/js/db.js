@@ -49,6 +49,7 @@ function exerciseFromForm(data) {
     measurementType: data.measurementType, // "weight_reps" | "reps" | "time"
     timeUnit: data.measurementType === 'time' ? data.timeUnit : null, // "s" | "min"
     note: data.note && data.note.trim() ? data.note.trim() : null,
+    videoUrl: data.videoUrl && data.videoUrl.trim() ? data.videoUrl.trim() : null,
     alternativeExerciseIds: data.alternativeExerciseIds || [],
   };
 }

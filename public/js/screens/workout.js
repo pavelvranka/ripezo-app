@@ -19,7 +19,8 @@ import {
   loadDraft,
   clearDraft,
 } from '../db.js';
-import { measurementLabel, youtubeSearchUrl } from '../exercise-meta.js';
+import { measurementLabel } from '../exercise-meta.js';
+import { openExerciseInfo } from '../info.js';
 
 let active = null; // rozpracovaný trénink, nebo null
 let saving = false; // pojistka proti dvojímu uložení (dvojklik na „Dokončit")
@@ -255,16 +256,7 @@ function exerciseCard(slot, index, exMap, redraw) {
   ]);
 
   const actions = el('div', { class: 'card-actions' }, [
-    performed
-      ? el(
-          'button',
-          {
-            class: 'text-btn',
-            onClick: () => window.open(youtubeSearchUrl(perfName), '_blank', 'noopener'),
-          },
-          'ℹ️ Info'
-        )
-      : null,
+    performed ? el('button', { class: 'text-btn', onClick: () => openExerciseInfo(performed) }, 'ℹ️ Info') : null,
     alternativeSelect(slot, planned, exMap, redraw),
   ]);
 

@@ -1,0 +1,444 @@
+{
+  "app": "ripezo",
+  "schemaVersion": 1,
+  "exportedAt": "2026-08-18T21:21:45.347Z",
+  "data": {
+    "exercises": [
+      {
+        "id": 1,
+        "name": "Chest Press (stroj)",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Sedací tlak. Nastavení: Sedadlo tak, aby madla byla v úrovni bradavek. Opěradlo blíže, aby šly lopatky zatlačit dozadu. Provedení: Nohy pevně na zemi, lopatky stažené, tlačit dopředu do téměř propnutí. Nezvedat ramena. Pomalu zpět.",
+        "videoUrl": "https://youtu.be/zgP-UCKGe24",
+        "alternativeExerciseIds": [
+          2
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 2,
+        "name": "Kliky",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Tělo v jedné linii, lokty ~45°, prsa těsně nad zemí, neprohýbat bedra, kontrolovaný návrat.",
+        "videoUrl": "https://www.youtube.com/watch?v=_l3ySVKYVJ8",
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 3,
+        "name": "Cable Fly",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Dvě stojaté kladky. Nastavení: Madla v úrovni ramen. Provedení: Jeden krok dopředu, lehký předklon, lokty mírně pokrčené. Spojovat ruce před tělem, pak pomalu zpět až ucítíš protažení prsou.",
+        "videoUrl": "https://www.youtube.com/watch?v=eozdVDA78K0",
+        "alternativeExerciseIds": [
+          4,
+          2
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 4,
+        "name": "Butterfly (peck deck)",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj na stahování rukou před tělem (peck deck). Lokty ve výšce ramen, madla stahuj obloukem před hrudník, pomalu zpět. Nezvedat ramena. Alternativa ke Cable Fly.",
+        "videoUrl": null,
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 5,
+        "name": "Shoulder Press (stroj)",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Tlak na ramena. Nastavení: Sedadlo tak, aby madla byla na úrovni uší. Provedení: Záda přitisknutá, lopatky dole, tlak nahoru, neprohýbat se. Pomalu zpět.",
+        "videoUrl": "https://youtube.com/shorts/e1scliIVDQo",
+        "alternativeExerciseIds": [
+          6
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 6,
+        "name": "Pike kliky",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Kliky ve „stříšce\" (boky nahoře, hlava míří k zemi mezi ruce). Zaměřeno na ramena. Lokty kontrolovaně. Domácí náhrada za tlak na ramena vlastní vahou.",
+        "videoUrl": null,
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 7,
+        "name": "Triceps Rope Extension",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Horní kladka + lano. Nastavení: Kladka nahoře. Provedení: Stoj, lokty u těla, táhnout dolů, dole lano rozevřít. Návrat jen po 90°.",
+        "videoUrl": "https://www.youtube.com/watch?v=vB5OHsJ3EME",
+        "alternativeExerciseIds": [
+          8,
+          9
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 8,
+        "name": "Assisted Dips",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Stroj: Dipy s protiváhou. Nastavení: Zvol střední pomoc. Provedení: Kolena na podložce, ruce na madlech. Spouštět trup mezi ruce, dokud ramena nejsou níž než lokty. Nahoru kontrolovaně.",
+        "videoUrl": "https://youtu.be/kbmVlw-i0Vs",
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 9,
+        "name": "Diamantové kliky",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Dlaně blízko u sebe (diamant), lokty u těla, tělo rovné. Kontrolovaný pohyb. Domácí náhrada na triceps.",
+        "videoUrl": "https://www.youtube.com/watch?v=J0DnG1_S92I",
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 10,
+        "name": "Woodchopper (kladka)",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Horní kladka + jedno madlo. Nastavení: Madlo nad hlavou. Provedení: Stát bokem ke kladce, obě ruce na madle. Tah diagonálně shora dolů přes tělo. Boky stabilní, rotuje trup.",
+        "videoUrl": "https://www.youtube.com/watch?v=11gY9z3sL3M",
+        "alternativeExerciseIds": [
+          11
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 11,
+        "name": "Russian twist",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Sed, mírný záklon, nohy nad zemí (nebo paty na zemi). Rotace trupu ze strany na stranu, ruce vedou pohyb, zpevněný střed. Domácí náhrada za rotace.",
+        "videoUrl": null,
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 12,
+        "name": "Plank",
+        "measurementType": "time",
+        "timeUnit": "s",
+        "note": "Předloktí pod rameny, tělo rovná linie, břicho a hýždě aktivní, nepropadat se.",
+        "videoUrl": "https://www.youtube.com/watch?v=pSHjTRCQxIw",
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 13,
+        "name": "Lat Pulldown",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Horní kladka. Nastavení: Opěrky stehen pevně na nohou. Provedení: Široký úchop, stáhnout tyč k horní části hrudníku. Lopatky dolů/dozadu. Nenechat těžkou váhu tahat tělo nahoru.",
+        "videoUrl": "https://www.youtube.com/watch?v=AOpi-p0cJkc",
+        "alternativeExerciseIds": [
+          14
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 14,
+        "name": "Australské shyby (pod stolem)",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Lehni si pod pevný stůl nebo nízkou tyč, chytni hranu nadhmatem, tělo rovné jako prkno, přitahuj hrudník k hraně a pomalu zpět. Domácí náhrada na záda vlastní vahou.",
+        "videoUrl": null,
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 15,
+        "name": "Seated Row",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Veslovací rám nebo kladka. Nastavení: Dosah na madla s rovnými zády. Provedení: Táhnout k bokům, lopatky stahovat dozadu, trup nezhýbat. Pomalu zpět.",
+        "videoUrl": "https://www.youtube.com/watch?v=GZbfZ033f74",
+        "alternativeExerciseIds": [
+          14
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 16,
+        "name": "Face Pull",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Horní kladka + lano. Nastavení: Lano ve výšce nad hlavou. Provedení: Tah k obličeji, lokty vysoko, palce míří „za uši\". Ramena držet dole.",
+        "videoUrl": "https://www.youtube.com/watch?v=rep-qVOkqgk",
+        "alternativeExerciseIds": [
+          17
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 17,
+        "name": "Y-T-W na břiše",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Leh na břiše, čelo dolů. Zvedej natažené ruce nad zem postupně do tvaru Y, T a W, palce nahoru, lopatky stahuj. Zadní ramena a mezilopatkové svaly. Domácí náhrada za Face Pull.",
+        "videoUrl": null,
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 18,
+        "name": "Rear-Delt Cable Fly",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Dvě kladky. Nastavení: Madla v úrovni ramen. Provedení: Pravá ruka bere levou kladku a naopak. Rozpažovat dozadu, hrudník lehce vpřed, lokty mírně pokrčené.",
+        "videoUrl": "https://www.youtube.com/watch?v=pYcpY20QaE8",
+        "alternativeExerciseIds": [
+          19,
+          17
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 19,
+        "name": "Reverse butterfly",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Opačná verze peck decku – rozpažování dozadu na zadní ramena. Lokty ve výšce ramen, kontrolovaně, bez švihu.",
+        "videoUrl": null,
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 20,
+        "name": "Cable Biceps Curl",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Spodní kladka. Nastavení: Tyč na spodní pozici. Provedení: Stát rovně, lokty u těla, zvedat tyč k ramenům. Nepoužívat švih. Pomalu zpět.",
+        "videoUrl": "https://www.youtube.com/watch?v=av7-8igSXTs",
+        "alternativeExerciseIds": [
+          21
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 21,
+        "name": "Biceps s činkou",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Zdvih s jednoručkami – lokty u těla, bez švihu, kontrolovaně nahoru i dolů. (Náhrada za kladku, pokud máš činky.)",
+        "videoUrl": null,
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 22,
+        "name": "Back Extension",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Hyperextenze. Nastavení: Polstrování na horních stehnech, aby se trup volně skláněl. Provedení: Trup zvednout jen do roviny s nohama. Neprohýbat se v bedrech.",
+        "videoUrl": "https://www.youtube.com/watch?v=ph3pddpKzzw",
+        "alternativeExerciseIds": [
+          23
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 23,
+        "name": "Superman",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Leh na břiše, současně zvedej natažené ruce, hrudník a nohy, chvíli výdrž, pomalu zpět. Spodní záda a hýždě. Domácí náhrada za hyperextenzi.",
+        "videoUrl": null,
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 24,
+        "name": "Dead Bug",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Leh na zádech, ruce nahoru, kolena 90°. Střídavě natahovat opačnou ruku a nohu těsně nad zem. Bedra přitlačená do podložky.",
+        "videoUrl": "https://www.youtube.com/watch?v=2Z2gY-24ycQ",
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 25,
+        "name": "Leg Press",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Leg press. Nastavení: Sedadlo blíž, aby kolena při dolní pozici nebyla pod 90°. Provedení: Chodidla na šířku ramen, tlačit nahoru bez zamčení kolen. Dolů pomalu.",
+        "videoUrl": "https://www.youtube.com/watch?v=s9-zeVqL6vE",
+        "alternativeExerciseIds": [
+          26
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 26,
+        "name": "Dřepy s vlastní vahou",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Dřep na šířku ramen, kolena ve směru špiček, dolů zhruba do pravého úhlu, paty na zemi, vzpřímený trup. Domácí náhrada za leg press.",
+        "videoUrl": null,
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 27,
+        "name": "Hamstring Curl",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Sedací nebo ležící zakopávání. Nastavení: Polstrování těsně nad kotníky, osa stroje zarovnaná s koleny. Provedení: Zakopnout plynule nahoru, pomalu zpět.",
+        "videoUrl": "https://www.youtube.com/watch?v=1Tq3QdYUuHs",
+        "alternativeExerciseIds": [
+          28
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 28,
+        "name": "Glute bridge (mostík)",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Leh na zádech, chodidla u hýždí. Zvednout boky nahoru, stáhnout hýždě, chvíli výdrž, pomalu dolů. Zadní strana stehen a hýždě. Domácí náhrada za zakopávání.",
+        "videoUrl": null,
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 29,
+        "name": "Bulgarian Split Squat",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Přední noha ~0,5 m od lavičky, zadní noha nártem na lavičce. Jít dolů kolenem zadní nohy, tělo rovně, aktivní přední noha. (Váhu nech prázdnou, pokud jdeš jen s vlastní vahou.)",
+        "videoUrl": "https://www.youtube.com/watch?v=2C-uNgKwPLE",
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 30,
+        "name": "Cable Glute Kickback",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Spodní kladka + kotníkový popruh. Nastavení: Kladka na nejnižší pozici. Provedení: Zanožuješ dozadu a mírně nahoru, boky rovně, pomalu zpět.",
+        "videoUrl": "https://www.youtube.com/watch?v=i-Qja94_MhU",
+        "alternativeExerciseIds": [
+          31
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 31,
+        "name": "Zanožování v kleku",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Vzpor klečmo, záda rovná. Zanožuj jednu nohu vzad a nahoru (koleno pokrčené), stahuj hýždě, střídej strany. Domácí náhrada za kickback.",
+        "videoUrl": null,
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 32,
+        "name": "Cable Core Rotation",
+        "measurementType": "weight_reps",
+        "timeUnit": null,
+        "note": "Stroj: Kladka v úrovni hrudníku. Provedení: Stoj pevně, ruce natažené, rotace trupu proti odporu. Boky zůstávají čelem vpřed.",
+        "videoUrl": "https://www.youtube.com/watch?v=i-Qja94_MhU",
+        "alternativeExerciseIds": [
+          11
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 33,
+        "name": "Hanging Knee Raises",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Vis na hrazdě nebo loketní opěrce. Zvedat kolena nahoru, nehoupat se, neprohýbat bedra.",
+        "videoUrl": "https://www.youtube.com/watch?v=l4xvI5I6AsE",
+        "alternativeExerciseIds": [
+          34
+        ],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 34,
+        "name": "Zvedání nohou v lehu",
+        "measurementType": "reps",
+        "timeUnit": null,
+        "note": "Leh na zádech, ruce podél těla nebo pod hýžděmi. Zvedej natažené nohy nahoru a pomalu dolů, bedra u země. Domácí náhrada za spodní břicho.",
+        "videoUrl": null,
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 35,
+        "name": "Side Plank",
+        "measurementType": "time",
+        "timeUnit": "s",
+        "note": "Opora na předloktí, boky zvednuté, tělo v jedné linii. Střídej strany.",
+        "videoUrl": "https://www.youtube.com/watch?v=K2VljzCC16g",
+        "alternativeExerciseIds": [],
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      }
+    ],
+    "sequences": [
+      {
+        "id": 1,
+        "name": "Den 1 – Tlaky",
+        "exerciseIds": [
+          1,
+          3,
+          5,
+          7,
+          10,
+          12
+        ],
+        "sortOrder": 1,
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 2,
+        "name": "Den 2 – Záda / tahy",
+        "exerciseIds": [
+          13,
+          15,
+          16,
+          18,
+          20,
+          22,
+          24
+        ],
+        "sortOrder": 2,
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      },
+      {
+        "id": 3,
+        "name": "Den 3 – Nohy",
+        "exerciseIds": [
+          25,
+          27,
+          29,
+          30,
+          32,
+          9,
+          33,
+          35
+        ],
+        "sortOrder": 3,
+        "createdAt": "2026-08-18T21:21:45.347Z"
+      }
+    ],
+    "sessions": [],
+    "sessionLogs": [],
+    "settings": []
+  }
+}
